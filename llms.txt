@@ -1,0 +1,37 @@
+# DAMM Capital
+
+> Institutional-grade decentralized finance.
+
+DAMM Capital is an on-chain asset management firm. We research, build and deploy quantitative strategies that execute autonomously through smart contracts — transparent, permissionless, and fully auditable.
+
+Our team combines deep technical expertise with rigorous risk management. We don't predict markets. We engineer systems that adapt to them.
+
+## Funds
+
+- **DAMMstable**: Market-neutral strategies for stablecoin yield with minimized volatility.
+- **DAMMeth**: Yield generation engineered for long-term ETH accumulation.
+- **DAMMbtc**: Capital conservation with systematic dividend flow. (Coming Soon)
+
+## DaaS (DeFi as a Service)
+
+- Smart contract integration and development of on-chain financial products with reduced costs.
+- Liquidity strategy design and Protocol-Owned Liquidity optimization.
+
+## Links
+
+- Website: https://dammcap.finance
+- App: https://app.dammcap.finance/funds
+- Docs: https://damm-capital.gitbook.io/damm-capital-docs
+- GitHub: https://github.com/DAMM-Cap
+- X/Twitter: https://x.com/DAMM_Capital
+- LinkedIn: https://www.linkedin.com/company/damm-capital/
+
+## Pages
+
+- [Home](https://dammcap.finance/)
+- [DAMMstable Factsheet](https://dammcap.finance/funds/dammstable)
+- [DAMMeth Factsheet](https://dammcap.finance/funds/dammeth)
+- [Careers](https://dammcap.finance/careers)
+- [Contact](https://dammcap.finance/contact)
+- [Terms of Service](https://dammcap.finance/terms)
+- [Privacy Policy](https://dammcap.finance/privacy)
